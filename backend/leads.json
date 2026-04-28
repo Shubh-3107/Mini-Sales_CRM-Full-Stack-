@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "name": "Rahul Sharma",
+    "phone": "9876543210",
+    "email": "rahul@gmail.com",
+    "status": "Sold"
+  },
+  {
+    "id": 2,
+    "name": "Anjali Verma",
+    "phone": "9123456780",
+    "email": "anjali@gmail.com",
+    "status": "Sold"
+  }
+]
